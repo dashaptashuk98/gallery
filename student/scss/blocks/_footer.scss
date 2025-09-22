@@ -1,0 +1,65 @@
+.footer {
+  background-color: $color-black;
+  padding: 40px 0;
+
+  &__content {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: center;
+    gap: 20px;
+    @include vp-767 {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__logo-link {
+    svg {
+      width: 140px;
+      height: 40px;
+    }
+    @include vp-767 {
+      display: block;
+      margin: 0 auto;
+    }
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  &__info-tel {
+    color: $color-white;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 36px;
+    letter-spacing: -0.02em;
+    @include vp-1023 {
+      width: 253px;
+    }
+    @include vp-767 {
+      font-size: 24px;
+      line-height: 28px;
+      text-align: center;
+    }
+  }
+
+  &__info-tel:hover,
+  &__info-tel:focus-visible {
+    color: $color-deep-lilac;
+  }
+
+  &__info-description {
+    color: $color-white-50;
+    font-size: 14px;
+    line-height: 18px;
+    margin: 0;
+    @include vp-767 {
+      font-size: 12px;
+      line-height: 16px;
+      text-align: center;
+    }
+  }
+}

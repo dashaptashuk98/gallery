@@ -1,0 +1,444 @@
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+
+  &::after {
+    content: "";
+    z-index: -1;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: $color-black-60;
+    pointer-events: none;
+  }
+ 
+  &__title {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 36px;
+    text-align: center;
+    margin: 0 0 83px;
+    color: $color-nero;
+    @include vp-1023 {
+      font-size: 26px;
+      line-height: 32px;
+      margin: 0 0 53px;
+    }
+    @include vp-767 {
+      font-size: 20px;
+      line-height: 20px;
+      margin: 0 auto;
+      margin-bottom: 43px;
+      width: 180px;
+    }
+  }
+
+  &__add {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: $color-grey-suit;
+    @include vp-767 {
+      font-size: 10px;
+      line-height: 12px;
+      text-align: center;
+    }
+  }
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  &__icon {
+    display: block;
+    position: absolute;
+    bottom: 80px;
+    left: 130px;
+    opacity: 50%;
+    @include vp-1023 {
+      opacity: 1;
+      bottom: 110px;
+      left: 20px;
+    }
+    @include vp-767 {
+      display: none;
+    }
+  }
+
+  &__plane {
+    position: absolute;
+    display: block;
+    right: 160px;
+    bottom: 40px;
+    opacity: 50%;
+    @include vp-1023 {
+      opacity: 1;
+      right: 40px;
+      bottom: 0px;
+    }
+    @include vp-767 {
+      display: none;
+    }
+  }
+
+  &-input {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  &__icon3 {
+    position: absolute;
+    top: 149px;
+    left: -34px;
+    width: 100%;
+    @include vp-1023 {
+      top: 231px;
+      left: -50px;
+    }
+    @include vp-767 {
+      top: 192px;
+      left: -31px;
+    }
+  }
+
+  &__icon2 {
+    position: absolute;
+    top: 174px;
+    right: -37px;
+    width: 100%;
+    @include vp-1023 {
+      top: 257px;
+      right: -21px;
+    }
+    @include vp-767 {
+      top: 217px;
+      right: -38px;
+    }
+  }
+
+  &__thanks {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 36px;
+    color: $color-nero;
+    text-align: center;
+    display: block;
+    margin: 0;
+    @include vp-1023 {
+      font-size: 26px;
+      line-height: 32px;
+    }
+    @include vp-767 {
+      font-size: 20px;
+      line-height: 20px;
+    }
+  }
+
+  &__all {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    @include vp-767 {
+      gap: 15px;
+      padding-top: 10px;
+    }
+  }
+
+  &__inside {
+    width: 100%;
+    padding: 244px 0 90px 0;
+    @include vp-1023 {
+      padding: 324px 0 168px 0;
+    }
+    @include vp-767 {
+      padding: 277px 0 122px 0;
+    }
+  }
+
+  &__photos {
+    display: flex;
+  }
+
+  &__text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    color: $color-nero;
+    margin: 0 0 20px;
+    text-align: center;
+    @include vp-767 {
+      font-size: 13px;
+      line-height: 16px;
+      width: 160px;
+      margin: 0 0 15px;
+    }
+  }
+
+  &-input__field {
+    border: 1px solid $color-hawkes-blue;
+    width: 100%;
+    padding: 16px;
+    height: 52px;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 20px;
+    color: $color-nero;
+    border-radius: 8px;
+    user-select: none;
+    @include vp-1023 {
+      width: 100%;
+    }
+  }
+
+  &-input__field::placeholder {
+    color: $color-grey-suit;
+  }
+
+  &-input__field:hover {
+    border: 1px solid $color-deep-lilac;
+  }
+
+  &-input__field:focus {
+    border: 1px solid $color-deep-lilac;
+    outline: none;
+  }
+
+  &-input__label {
+    position: absolute;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: $color-grey-suit;
+    top: -23px;
+    left: 0px;
+  }
+
+  &__wrap {
+    display: flex;
+    width: 100%;
+    gap: 30px;
+    @include vp-1023 {
+      flex-direction: column;
+      gap: 43px;
+    }
+  }
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 53px;
+    margin: 0 0 40px;
+    @include vp-1023 {
+      margin: 0 0 30px;
+      gap: 43px;
+    }
+  }
+
+  &-input__place {
+    border: 1px solid $color-hawkes-blue;
+    width: 100%;
+    border-radius: 8px;
+    resize: none;
+    height: 160px;
+    padding: 16px;
+  }
+
+  &-input__place::placeholder {
+    color: $color-grey-suit;
+  }
+
+  &-input__place:hover {
+    border: 1px solid $color-deep-lilac;
+  }
+
+  &-input__place:focus {
+    border: 1px solid $color-deep-lilac;
+    outline: none;
+  }
+
+  &__wrapper {
+    position: relative;
+    display: flex;
+    overflow-y: auto;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 40px;
+    display: none;
+    
+    @include vp-1023 {
+      padding: 0px;
+    }
+    @include vp-767 {
+      padding: 0px;
+    }
+  }
+ 
+ 
+  &__content {
+    position: relative;
+    width: 100%;
+    border-radius: 40px;
+    max-width: 1100px;
+    min-height: 586px;
+    margin: auto;
+    padding: 30px 70px 60px;
+    background-color: $color-white;
+    @include vp-1023 {
+      height: 100%;
+      border-radius: 0;
+    }
+    @include vp-767 {
+      padding: 20px;
+      border-radius: 0;
+    }
+  }
+
+  &__close-btn {
+    position: absolute;
+    top: 12px;
+    right: 23px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    height: 70px;
+    padding: 0;
+    background-color: $color-ghost-white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+    @include vp-767 {
+      width: 48px;
+      height: 48px;
+      top: 5px;
+      right: 5px;
+    }
+  }
+
+  &-input__error {
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    color: $color-error;
+   
+  }
+  
+
+  &-input--error .modal-input__field:hover {
+    border: 1px solid $color-error;
+  }
+
+  &-input--error .modal-input__field:focus {
+    border: 1px solid $color-error;
+  }
+
+  &__close-btn:hover {
+    background-color: $color-white-lilac-2;
+  }
+
+  &__close-btn:focus {
+    background-color: $color-white-lilac-2;
+  }
+
+  &__btn {
+    margin: 0 auto;
+    @include vp-1023 {
+      width: 300px;
+      font-size: 14px;
+      line-height: 18px;
+    }
+    @include vp-767 {
+      width: 100%;
+    }
+    @include vp-767 {
+      font-size: 12px;
+      line-height: 16px;
+    }
+  }
+
+  &__btn--small {
+    width: 200px;
+    @include vp-767 {
+      width: 160px;
+    }
+  }
+  &__success{
+    position: relative;
+    display: flex;
+    overflow-y: auto;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    padding: 40px;
+    display: none;
+    @include vp-1023 {
+      padding: 0px;
+    }
+    @include vp-767 {
+      padding: 0px;
+    }
+
+  }
+  &--active {
+    display: block;
+  }
+  &--active .modal__wrapper {
+    display: block;
+  }
+  &--success {
+    display: block;
+  }
+  &--success .modal__success{
+    display: block;
+  }
+  &__btn.btn.modal__btn--small:hover {
+    background-color: $color-white-lilac-2;
+    color: $color-deep-lilac;
+  }
+
+  &__btn.btn.modal__btn--small:focus {
+    background-color: $color-white-lilac-2;
+    color: $color-deep-lilac;
+  }
+}
+
+.modal-input__field:disabled {
+  background: $color-white-50;
+}
+
+.modal-input__field:disabled:hover {
+  border: 1px solid $color-hawkes-blue;
+  outline: none;
+}
+
+.modal-input__field:disabled + .decoration-input__label {
+  color: $color-white-30;
+}
+
+.modal-input__place:disabled + .decoration-input__label {
+  color: $color-white-30;
+}
+.modal-input--error  .modal-input__field{
+  border: 1px solid $color-error;
+}
